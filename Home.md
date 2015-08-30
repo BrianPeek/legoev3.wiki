@@ -182,9 +182,7 @@ When creating a WinRT application which uses this library, certain capabilities 
 * ID_CAP_NETWORKING (for NetworkConnection)
 
 ## More Information
-Check out the Getting Started video:
-
-{video:url=https://channel9.msdn.com/posts/LEGO-Mindstorms-EV3-API,type=channel9,width=512,height=288,align=left}
+Check out the [Getting Started](https://channel9.msdn.com/posts/LEGO-Mindstorms-EV3-API) video on Channel9 for more info!
 
 ## Known Issues
 ### v1.0
