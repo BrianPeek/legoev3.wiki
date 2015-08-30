@@ -28,20 +28,20 @@ The LEGO EV3 brick can be connected via USB (except for Windows Phone), Bluetoot
 ### Bluetooth
 To enable Bluetooth on the brick, navigate to the Settings tab (the wrench icon) and select Bluetooth.  Make sure the Visibility and Bluetooth items are both checked as shown:
 
-[image:bluetoothbrick.jpg)
+[[images/bluetoothbrick.jpg]]
 
 The pairing process via Bluetooth will be different with each platform.  In summary, you will need to open your Bluetooth settings, search for devices, find the one named EV3, pair, entering the code 1234 when prompted, and the devices should pair.
 
 ### WiFi
 WiFi is not built in to the EV3 brick.  The only adapter that is compatible and supported is the NETGEAR N150 USB device (WNA1100), which can be plugged into the USB port on the side of the brick.  You can also configure WiFi by opening the desktop MINDSTORMS software, starting a project, and configuring by clicking on the wrench icon in the lower right of the screen, selecting your access point, clicking the Connect button, and configuring the password:
 
-[image:wifidesktop.png)
+[[images/wifidesktop.png]]
 
 You can also do this via the brick itself from the WiFi section under the Settings tab.  Once enabled and connected, you will be able to determine the brick's IP address by selecting the current connection in the list of connections on the brick.
 
-[image:connection.jpg)
+[[images/connection.jpg]]
 
-[image:ip.jpg)
+[[images/ip.jpg]]
 
 ## References
 First off, you will need to set a reference to the appropriate library for the application type you're creating.  You can find the library and set a reference easily using NuGet.  The three libraries are named:
