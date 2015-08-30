@@ -1,21 +1,21 @@
 #Getting Started Guide
 
 ##Index
-* [Getting Started](Getting Started)
-* [Pairing the Brick](Pairing the Brick)
-* [References](References)
-* [Creating a Brick Object](Creating a Brick object)
-* [Events and Ports](Events and Ports)
-* [Connecting to the Brick](Connecting to the Brick)
-* [Direct, System, and Batch Commands](Direct, System, and Batch Commands)
-  * [Motors](Motors)
-  * [Sensors](Sensors)
-  * [System Commands](System Commands)
-  * [Batch Commands](Batch Commands)
-* [WinRT Permissions](WinRT Permissions)
-* [Phone Permissions](Phone Permissions)
-* [More Information](More Info)
-* [Known Issues](Known Issues)
+* [Getting Started](#Getting-Started)
+* [Pairing the Brick](#Pairing-the-Brick)
+* [References](#References)
+* [Creating a Brick Object](#Creating-a-Brick-object)
+* [Events and Ports](#Events-and-Ports)
+* [Connecting to the Brick](#Connecting-to-the-Brick)
+* [Direct, System, and Batch Commands](#Direct-System-and-Batch-Commands)
+  * [Motors](#Motors)
+  * [Sensors](#Sensors)
+  * [System Commands](#System-Commands)
+  * [Batch Commands](#Batch-Commands)
+* [WinRT Permissions](#WinRT-Permissions)
+* [Phone Permissions](#Phone-Permissions)
+* [More Information](#More-Info)
+* [Known Issues](#Known-Issues)
 
 **Please note that this library requires firmware v1.03H or higher to be installed on the brick.  You can install this firmware with the LEGO MINDSTORMS desktop software from the Tools -> Firmware Update menu item.**
 
