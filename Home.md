@@ -1,6 +1,6 @@
-#Getting Started Guide
+# Getting Started Guide
 
-##Index
+## Index
 * [Getting Started](#getting-started)
 * [Pairing the Brick](#pairing-the-brick)
 * [References](#references)
@@ -182,7 +182,7 @@ When creating a WinRT application which uses this library, certain capabilities 
 * ID_CAP_NETWORKING (for NetworkConnection)
 
 ## More Information
-Check out the [Getting Started](https://channel9.msdn.com/posts/LEGO-Mindstorms-EV3-API) video on Channel9 for more info!
+Check out the [Getting Started](https://channel9.msdn.com/posts/LEGO-Mindstorms-EV3-API) video on Channel9 for more info!  Also, read more on how the firmware works with [LEGO's docs](https://lc-www-live-s.legocdn.com/r/www/r/mindstorms/-/media/franchises/mindstorms%202014/downloads/firmware%20and%20software/advanced/lego%20mindstorms%20ev3%20firmware%20developer%20kit.pdf?l.r2=830923294).
 
 ## Known Issues
 ### v1.0
